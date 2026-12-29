@@ -1,4 +1,3 @@
-
 document.addEventListener('DOMContentLoaded', function() {  
     fetch('/api/invoice')
         .then(resp => resp.json())
